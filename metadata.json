@@ -1,0 +1,6 @@
+{
+  "name": "SGD Aragua - Sistema de Gestión Documental",
+  "description": "Sistema Notarial y Archivo Soberano de la Gobernación del Estado Bolivariano de Aragua con radicación de folios, trazabilidad y cifrado institucional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

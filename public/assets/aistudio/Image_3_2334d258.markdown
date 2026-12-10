@@ -1,0 +1,226 @@
+---
+name: Aragua Archival Heritage
+colors:
+  surface: '#fff8ef'
+  surface-dim: '#dfd9d0'
+  surface-bright: '#fff8ef'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#f9f3ea'
+  surface-container: '#f3ede4'
+  surface-container-high: '#ede7de'
+  surface-container-highest: '#e8e2d9'
+  on-surface: '#1d1b16'
+  on-surface-variant: '#57423f'
+  inverse-surface: '#33302a'
+  inverse-on-surface: '#f6f0e7'
+  outline: '#8a716e'
+  outline-variant: '#dec0bc'
+  surface-tint: '#a53a33'
+  primary: '#450003'
+  on-primary: '#ffffff'
+  primary-container: '#680c0d'
+  on-primary-container: '#f3746a'
+  inverse-primary: '#ffb4ac'
+  secondary: '#735c00'
+  on-secondary: '#ffffff'
+  secondary-container: '#fed65b'
+  on-secondary-container: '#745c00'
+  tertiary: '#43010f'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#601723'
+  on-tertiary-container: '#e27d85'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#ffdad6'
+  primary-fixed-dim: '#ffb4ac'
+  on-primary-fixed: '#410002'
+  on-primary-fixed-variant: '#85221f'
+  secondary-fixed: '#ffe088'
+  secondary-fixed-dim: '#e9c349'
+  on-secondary-fixed: '#241a00'
+  on-secondary-fixed-variant: '#574500'
+  tertiary-fixed: '#ffdadb'
+  tertiary-fixed-dim: '#ffb2b7'
+  on-tertiary-fixed: '#40000e'
+  on-tertiary-fixed-variant: '#7b2c36'
+  background: '#fff8ef'
+  on-background: '#1d1b16'
+  surface-variant: '#e8e2d9'
+typography:
+  display-lg:
+    fontFamily: Playfair Display
+    fontSize: 48px
+    fontWeight: '700'
+    lineHeight: 56px
+    letterSpacing: -0.02em
+  display-lg-mobile:
+    fontFamily: Playfair Display
+    fontSize: 32px
+    fontWeight: '700'
+    lineHeight: 40px
+    letterSpacing: -0.01em
+  headline-lg:
+    fontFamily: Playfair Display
+    fontSize: 32px
+    fontWeight: '600'
+    lineHeight: 40px
+    letterSpacing: -0.01em
+  headline-lg-mobile:
+    fontFamily: Playfair Display
+    fontSize: 26px
+    fontWeight: '600'
+    lineHeight: 34px
+    letterSpacing: -0.01em
+  headline-md:
+    fontFamily: Playfair Display
+    fontSize: 24px
+    fontWeight: '600'
+    lineHeight: 32px
+    letterSpacing: 0em
+  headline-sm:
+    fontFamily: Playfair Display
+    fontSize: 20px
+    fontWeight: '600'
+    lineHeight: 28px
+    letterSpacing: 0em
+  title-md:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 16px
+    fontWeight: '700'
+    lineHeight: 24px
+    letterSpacing: 0.02em
+  body-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: 26px
+    letterSpacing: 0em
+  body-md:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 14px
+    fontWeight: '400'
+    lineHeight: 22px
+    letterSpacing: 0em
+  body-sm:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 12px
+    fontWeight: '400'
+    lineHeight: 18px
+    letterSpacing: 0.01em
+  label-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 14px
+    fontWeight: '600'
+    lineHeight: 20px
+    letterSpacing: 0.03em
+  label-sm:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 11px
+    fontWeight: '700'
+    lineHeight: 16px
+    letterSpacing: 0.06em
+rounded:
+  sm: 0.25rem
+  DEFAULT: 0.5rem
+  md: 0.75rem
+  lg: 1rem
+  xl: 1.5rem
+  full: 9999px
+spacing:
+  gutter: 1.5rem
+  gutter-sm: 1rem
+  gutter-lg: 2rem
+  margin: 2rem
+  margin-mobile: 1rem
+  margin-desktop: 3rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2.5rem
+---
+
+## Brand & Style
+
+This design system translates the bureaucratic rigor of institutional recordkeeping into an elevated, heritage-focused aesthetic. It fuses the tactile nostalgia of archival scrapbooking and subtle romantic/coquette sensibilities with the sovereign solemnity required by the Gobernación del Estado Aragua. The design rejects sterile, utilitarian government interfaces in favor of physical metaphors: stacked parchment sheets, archival wax seals, gilded borders, and collector desk arrangements.
+
+The visual style is **Tactile Vintage Institutional**:
+- **Parchment & Paper Depths**: Surfaces evoke heavy warm rag paper, linen file folders, and historic administrative decrees.
+- **Ornamental Restraint**: Delicate hairline fillets, classical corner notches, and antique brass fixtures ground the whimsical romanticism into deliberate, state-grade solemnity.
+- **Curated Tactility**: Subtle layered overlaps imitate an archivist’s desk, retaining high clarity, strict functional readability, and unambiguous operational paths for civic documentation workflows.
+
+## Colors
+
+The palette establishes an atmosphere of vintage prestige and deliberate administrative care through warm, organic neutrals and deep mineral pigments:
+
+- **Primary (`#680C0D` - Borgoña Imperial)**: Commands high-level authority, primary call-to-actions, formal emblem lines, and primary title states. Secondary variation incorporates deep garnet (`#800020`) for focused or pressed actions.
+- **Secondary (`#D4AF37` - Oro Antiguo)**: Serves as the gilded signature accent for seals, verified validation status badges, ceremonial dividing rules, and active tab highlights.
+- **Tertiary (`#B85B64` - Rosa Pátina)**: Softens institutional stiffness; applied to auxiliary indicators, secondary tags, and soft notification badges. A lighter tint (`#E8D3C8`) is reserved for contextual chip backgrounds and inner stroke highlights.
+- **Neutrals (`#ECE6DD`, `#F7F3ED`, `#FDFAF6`)**: Replaces synthetic grays with cream, ivory, and aged parchment tones. Deep charcoal (`#1B1717`) and dark oxblood (`#3B0708`) form the core ink types, ensuring high contrast without stark digital black.
+- **Shadow Tinting**: Shadows utilize translucent oxblood tones (`rgba(104, 12, 13, 0.08)`) instead of carbon black, preserving an authentic light-scattering paper quality across all cards.
+
+## Typography
+
+The typographic hierarchy pairs classical high-contrast serif headlines with a geometric yet warm sans-serif for high-density document reading and data entry:
+
+- **Headlines (Playfair Display)**: Infuses editorial grandeur, classical statecraft, and romantic poise into top-level navigation, official document headers, and sectional designations. Ligatures and italic styles are selectively reserved for document timestamps or ceremonial sub-captions.
+- **Body & Controls (Plus Jakarta Sans)**: Maintains operational clarity across tables, document logs, multi-step forms, and metadata panels. It preserves round, approachable counters that align with the overall warm, soft aesthetic without sacrificing legibility at compact sizes.
+- **Styling Rules**: Section labels and stamp metadata use uppercase formatting with extended letter spacing (`0.06em`) to evoke hand-stamped archival registry markers.
+
+## Layout & Spacing
+
+The layout is built upon an intentional, slightly offset fluid grid that simulates physical paperwork laid out across an executive desk:
+
+- **Desktop (12 Columns)**: Max container width of 1440px with generous margins (`margin-desktop: 3rem`) and open gutters (`gutter: 1.5rem`). Layouts allow asymmetric side panels (e.g., a 4-column document metadata folio alongside an 8-column reading viewer).
+- **Tablet (8 Columns)**: Margin collapses to `1.5rem` and gutters settle at `1rem`. Floating archival drawers tuck into side sheets.
+- **Mobile (4 Columns)**: Margins compress to `1rem`. Overlapping desk effects reduce into single-column vertical card stacks with top-edge stitching details.
+- **Rhythm**: Element padding leans on comfortable breathing room (`space-lg` inside cards) to convey the presence of archival folios rather than cramped transactional dashboards.
+
+## Elevation & Depth
+
+Visual depth is expressed through the physical layering of fine parchment surfaces, delicate oxblood outlines, and warm ambient back-shadows:
+
+- **Layer 0 (Canvas Backing)**: Textured base layer in warm antique linen (`#ECE6DD`), non-elevated.
+- **Layer 1 (Desk Folios & Secondary Cards)**: Background in pale ivory (`#F7F3ED`), bordered by a subtle 1px hairline rule in muted burgundy tone (`rgba(104, 12, 13, 0.12)`). Casts a faint tinted shadow: `box-shadow: 0 2px 8px rgba(104, 12, 13, 0.04)`.
+- **Layer 2 (Primary Document Cards & Active Files)**: Pure archival ivory (`#FDFAF6`), framed with an ornamental double-stroke or solid 1px burgundy line (`#680C0D`). Elevation: `box-shadow: 0 4px 20px rgba(104, 12, 13, 0.08)`.
+- **Layer 3 (Modals, Contextual Menus, & Floating Dossiers)**: Elevated white parchment (`#FFFFFF`) with a pronounced antique lift: `box-shadow: 0 12px 36px rgba(104, 12, 13, 0.14)`. Accented with a top decorative golden fillet (`#D4AF37`).
+- **Collage Overlap Technique**: Interactive dossier lists slightly offset the subsequent card along the Y/X axes (-8px overlap), giving the appearance of sorted physical files.
+
+## Shapes
+
+The shape vocabulary bridges vintage curvature and institutional balance:
+
+- **Corner Radius**: Main containers, folios, and modal frames use pronounced rounded corners (`16px` to `24px`), mimicking curved corner-cut ledger sheets and bookbound edges.
+- **Micro-Elements**: Chips, buttons, and state indicators maintain a matching `8px` or `12px` curvature.
+- **Scrapbook Fillets & Ribbons**: Key banners and document cards feature decorative pseudo-elements: corner ribbon clips (`#D4AF37`), serrated perforation edges, or recessed oval notches simulating administrative punch cards.
+
+## Components
+
+### Buttons
+- **Primary (Sello de Estado)**: Solid deep burgundy (`#680C0D`) fill with crisp ivory typography (`#FDFAF6`), 12px radius, bounded by an inner 1px inset line (`rgba(212, 175, 55, 0.4)`). Hover shifts to garnet (`#800020`) with an enhanced oxblood glow.
+- **Secondary (Cinta de Archivo)**: Cream surface (`#F7F3ED`) with a 1px solid burgundy border (`#680C0D`), text in oxblood (`#3B0708`). Hover adds a soft blush tint (`#E8D3C8`).
+- **Tertiary (Enlace Protocolar)**: Borderless text button in oxblood (`#680C0D`), accented by a delicate gold underline (`#D4AF37`) on hover.
+
+### Input Fields
+- Built on ivory backgrounds (`#FDFAF6`) with a 1.5px continuous outline in muted oxblood (`rgba(104, 12, 13, 0.25)`), transitioning to rich `#680C0D` on focus, paired with a soft 3px oxblood halo (`rgba(104, 12, 13, 0.1)`). 
+- Placeholder text in soft charcoal (`#7A7070`). Floating labels inherit `Playfair Display` in antique gold or deep garnet.
+
+### Cards & Dossiers
+- Finished with 20px rounded edges, 1px solid oxblood borders, and ivory fills (`#FDFAF6`).
+- Include top-edge decorative brass bars or centered header motifs resembling administrative bookplates.
+- Sub-cards within dashboards use a -4px layered tilt on secondary elements to achieve the curated desk-collage metaphor.
+
+### Checkboxes & Radios
+- Checkboxes feature rounded corners (4px), a 1.5px burgundy border, and a wax-stamp checkmark icon in antique gold (`#D4AF37`) when active.
+- Radio buttons utilize concentric circles with an oxblood ring and an inner gold lacquer center dot.
+
+### Chips & Badges (Marbetes de Clasificación)
+- Contained badges with 8px radius, pastel blush backgrounds (`#E8D3C8`), thin oxblood borders (`rgba(104, 12, 13, 0.2)`), and text set in bold `Plus Jakarta Sans` uppercase.
+- "Urgente" or "Confidencial" status tags feature a circular embossed wax seal graphic indicator.
+
+### Archival Lists & File Registers
+- Striped with alternating rows of pure warm white (`#FFFFFF`) and pale ivory (`#F7F3ED`).
+- Separated by thin, antique hairline rules (1px dotted or dashed `#680C0D` at 20% opacity).
+- Row hover states reveal a delicate left-hand burgundy ribbon tab indicator (4px solid `#680C0D`).

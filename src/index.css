@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  
+  --color-primary: #450003;
+  --color-primary-container: #680c0d;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #f3746a;
+  
+  --color-secondary: #735c00;
+  --color-secondary-container: #fed65b;
+  --color-secondary-fixed: #ffe088;
+  --color-secondary-fixed-dim: #e9c349;
+  
+  --color-tertiary: #43010f;
+  --color-tertiary-container: #601723;
+  
+  --color-surface: #fff8ef;
+  --color-surface-dim: #dfd9d0;
+  --color-surface-bright: #fff8ef;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f9f3ea;
+  --color-surface-container: #f3ede4;
+  --color-surface-container-high: #ede7de;
+  --color-surface-container-highest: #e8e2d9;
+  
+  --color-on-surface: #1d1b16;
+  --color-on-surface-variant: #57423f;
+  --color-outline: #8a716e;
+  --color-outline-variant: #dec0bc;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #fff8ef;
+    color: #1d1b16;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Custom Archival Watermark & Parchment textures */
+.parchment-border {
+  border: 1px solid rgba(104, 12, 13, 0.15);
+  box-shadow: 0 4px 20px rgba(104, 12, 13, 0.06);
+}
+
+.wax-seal-shadow {
+  box-shadow: 0 4px 16px rgba(104, 12, 13, 0.35);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
